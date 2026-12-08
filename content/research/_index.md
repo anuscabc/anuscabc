@@ -22,3 +22,4 @@ We study whether firms share gains from innovation tax incentives with incumbent
 Hiring and Workforce Composition at Innovative Firms (with Sabien Dobbelaere)
 
 Workforce Composition and the Pass-Through from Innovation to Competitiveness (with Daniele Aglio and Sabien Dobbelaere)
+
